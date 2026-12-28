@@ -1,0 +1,12 @@
+# 安装包不走仓库，统一通过 Releases 上传（单文件上限 2GB）
+*.apk
+*.aab
+*.zip
+*.7z
+
+# 系统与 Office 临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
