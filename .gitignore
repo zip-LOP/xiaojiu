@@ -10,3 +10,27 @@ desktop.ini
 .DS_Store
 ~$*
 *.tmp
+
+# —— 以下为源码目录必备，防止误提交密钥与构建产物 ——
+# 签名材料：绝不可外发
+*.p12
+*.keystore
+*.jks
+*.pem
+*.key
+
+# 模型权重
+*.gguf
+*.basalt
+*.safetensors
+*.onnx
+
+# 构建产物与本地环境
+build/
+out/
+.gradle/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
