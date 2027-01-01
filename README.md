@@ -12,7 +12,7 @@
 
 **[➡️ 点击下载最新版 APK](https://github.com/zip-LOP/xiaojiu/releases/latest)**
 
-下载页里同时提供《小九使用教程》（docx），需要图文版可以一并下载。完整教程也可以直接看 [使用教程](docs/使用教程.md)。
+下载页里有多个文件，按需取用：`XiaoJiu-v1.8.9.apk` 是安装包，装上就能用；`xiaojiu-v1.8.9-jniLibs-arm64-v8a.zip` 是给自行编译源码的人准备的 native 库；《小九使用教程》（docx）是图文说明，也可以直接看 [使用教程](docs/使用教程.md)。
 
 ## 安装
 
@@ -118,7 +118,7 @@ app/src/main/
 
 两点必须提前知道，别人自己编译时最容易卡住：
 
-1. **本地推理引擎的 native 库（`.so`）不在仓库里。** 发行版 APK 里带着它，源码仓库不带。所以自己编译出来的包只有「🌐 自己填地址」和「🤖 网关」两档能用，「📱 手机本地」档会因为缺 native 库起不来。
+1. **本地推理引擎的 native 库（`.so`）不在仓库里，在 Release 附件里。** 发行版 APK 已经把它打进去了；自己从源码编译的话，要额外下载 [xiaojiu-v1.8.9-jniLibs-arm64-v8a.zip](https://github.com/zip-LOP/xiaojiu/releases/latest)，解开得到 `jniLibs/arm64-v8a/*.so`，把整个 `jniLibs` 目录放进 `app/src/main/`。不装这一包，编译出的包只有「🌐 自己填地址」和「🤖 网关」两档能用，「📱 手机本地」档会因为缺 native 库起不来。
 2. **仓库不含签名库。** 要自己签名得自己生成 keystore，包名相同但签名不同，无法覆盖安装官方包。
 
 ## 说明
